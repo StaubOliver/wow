@@ -1,20 +1,12 @@
 {
-    "word": "whistleblower",
-    "expression": "work ______",
-    "today": "November 28th, 2026",
-    "date_fr": "28 novembre 2026",
-    "date_es": "28 de noviembre de 2026",
-    "date_it": "28 novembre 2026",
-    "date_ru": "28 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+    "word": "sullen",
+    "expression": "drone _",
+    "today": "November 29th, 2026",
+    "date_fr": "29 novembre 2026",
+    "date_es": "29 de noviembre de 2026",
+    "date_it": "29 novembre 2026",
+    "date_ru": "29 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
-        "date": "November 15th",
-        "date_fr": "15 novembre",
-        "date_es": "15 de noviembre",
-        "date_it": "15 novembre",
-        "date_ru": "15 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "leeway"
-    },
-    "past_terms_2": {
         "date": "November 16th",
         "date_fr": "16 novembre",
         "date_es": "16 de noviembre",
@@ -22,20 +14,28 @@
         "date_ru": "16 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
         "term": "overrule"
     },
+    "past_terms_2": {
+        "date": "November 17th",
+        "date_fr": "17 novembre",
+        "date_es": "17 de noviembre",
+        "date_it": "17 novembre",
+        "date_ru": "17 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "gambler"
+    },
     "past_terms_3": {
-        "date": "November 19th",
-        "date_fr": "19 novembre",
-        "date_es": "19 de noviembre",
-        "date_it": "19 novembre",
-        "date_ru": "19 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "set the bar high"
+        "date": "November 23rd",
+        "date_fr": "23 novembre",
+        "date_es": "23 de noviembre",
+        "date_it": "23 novembre",
+        "date_ru": "23 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "with a heavy heart"
     },
     "past_terms_4": {
-        "date": "November 24th",
-        "date_fr": "24 novembre",
-        "date_es": "24 de noviembre",
-        "date_it": "24 novembre",
-        "date_ru": "24 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "on the back burner"
+        "date": "November 26th",
+        "date_fr": "26 novembre",
+        "date_es": "26 de noviembre",
+        "date_it": "26 novembre",
+        "date_ru": "26 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "through thick and thin"
     }
 }
