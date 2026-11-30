@@ -1,26 +1,26 @@
 {
-    "word": "sullen",
-    "expression": "drone _",
-    "today": "November 29th, 2026",
-    "date_fr": "29 novembre 2026",
-    "date_es": "29 de noviembre de 2026",
-    "date_it": "29 novembre 2026",
-    "date_ru": "29 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+    "word": "severance",
+    "expression": "goof _____",
+    "today": "November 30th, 2026",
+    "date_fr": "30 novembre 2026",
+    "date_es": "30 de noviembre de 2026",
+    "date_it": "30 novembre 2026",
+    "date_ru": "30 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
-        "date": "November 16th",
-        "date_fr": "16 novembre",
-        "date_es": "16 de noviembre",
-        "date_it": "16 novembre",
-        "date_ru": "16 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "overrule"
-    },
-    "past_terms_2": {
         "date": "November 17th",
         "date_fr": "17 novembre",
         "date_es": "17 de noviembre",
         "date_it": "17 novembre",
         "date_ru": "17 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
         "term": "gambler"
+    },
+    "past_terms_2": {
+        "date": "November 20th",
+        "date_fr": "20 novembre",
+        "date_es": "20 de noviembre",
+        "date_it": "20 novembre",
+        "date_ru": "20 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "standoffish"
     },
     "past_terms_3": {
         "date": "November 23rd",
@@ -31,11 +31,11 @@
         "term": "with a heavy heart"
     },
     "past_terms_4": {
-        "date": "November 26th",
-        "date_fr": "26 novembre",
-        "date_es": "26 de noviembre",
-        "date_it": "26 novembre",
-        "date_ru": "26 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "through thick and thin"
+        "date": "November 27th",
+        "date_fr": "27 novembre",
+        "date_es": "27 de noviembre",
+        "date_it": "27 novembre",
+        "date_ru": "27 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "get down to business"
     }
 }
