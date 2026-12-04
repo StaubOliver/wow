@@ -1,26 +1,26 @@
 {
-    "word": "uneven",
-    "expression": "sickly ____",
-    "today": "December 2nd, 2026",
-    "date_fr": "2 d\u00e9cembre 2026",
-    "date_es": "2 de diciembre de 2026",
-    "date_it": "2 dicembre 2026",
-    "date_ru": "2 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+    "word": "willingly",
+    "expression": "leap ___",
+    "today": "December 4th, 2026",
+    "date_fr": "4 d\u00e9cembre 2026",
+    "date_es": "4 de diciembre de 2026",
+    "date_it": "4 dicembre 2026",
+    "date_ru": "4 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
-        "date": "November 26th",
-        "date_fr": "26 novembre",
-        "date_es": "26 de noviembre",
-        "date_it": "26 novembre",
-        "date_ru": "26 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "sparkler"
+        "date": "November 23rd",
+        "date_fr": "23 novembre",
+        "date_es": "23 de noviembre",
+        "date_it": "23 novembre",
+        "date_ru": "23 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "dinghy"
     },
     "past_terms_2": {
-        "date": "November 27th",
-        "date_fr": "27 novembre",
-        "date_es": "27 de noviembre",
-        "date_it": "27 novembre",
-        "date_ru": "27 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
-        "term": "buzzword"
+        "date": "November 28th",
+        "date_fr": "28 novembre",
+        "date_es": "28 de noviembre",
+        "date_it": "28 novembre",
+        "date_ru": "28 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433.",
+        "term": "whistleblower"
     },
     "past_terms_3": {
         "date": "November 30th",
@@ -31,11 +31,11 @@
         "term": "goof around"
     },
     "past_terms_4": {
-        "date": "December 1st",
-        "date_fr": "1er d\u00e9cembre",
-        "date_es": "1 de diciembre",
-        "date_it": "1 dicembre",
-        "date_ru": "1 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "push around"
+        "date": "December 2nd",
+        "date_fr": "2 d\u00e9cembre",
+        "date_es": "2 de diciembre",
+        "date_it": "2 dicembre",
+        "date_ru": "2 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "sickly sweet"
     }
 }
