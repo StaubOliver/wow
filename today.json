@@ -1,20 +1,12 @@
 {
-    "word": "bulky",
-    "expression": "gut _______",
-    "today": "December 12th, 2026",
-    "date_fr": "12 d\u00e9cembre 2026",
-    "date_es": "12 de diciembre de 2026",
-    "date_it": "12 dicembre 2026",
-    "date_ru": "12 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+    "word": "swollen",
+    "expression": "drift ____",
+    "today": "December 13th, 2026",
+    "date_fr": "13 d\u00e9cembre 2026",
+    "date_es": "13 de diciembre de 2026",
+    "date_it": "13 dicembre 2026",
+    "date_ru": "13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
-        "date": "December 1st",
-        "date_fr": "1er d\u00e9cembre",
-        "date_es": "1 de diciembre",
-        "date_it": "1 dicembre",
-        "date_ru": "1 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "hitchhike"
-    },
-    "past_terms_2": {
         "date": "December 5th",
         "date_fr": "5 d\u00e9cembre",
         "date_es": "5 de diciembre",
@@ -22,20 +14,28 @@
         "date_ru": "5 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
         "term": "halfheartedly"
     },
-    "past_terms_3": {
-        "date": "December 7th",
-        "date_fr": "7 d\u00e9cembre",
-        "date_es": "7 de diciembre",
-        "date_it": "7 dicembre",
-        "date_ru": "7 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "creep down"
+    "past_terms_2": {
+        "date": "December 8th",
+        "date_fr": "8 d\u00e9cembre",
+        "date_es": "8 de diciembre",
+        "date_it": "8 dicembre",
+        "date_ru": "8 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "wiggly"
     },
-    "past_terms_4": {
+    "past_terms_3": {
         "date": "December 10th",
         "date_fr": "10 d\u00e9cembre",
         "date_es": "10 de diciembre",
         "date_it": "10 dicembre",
         "date_ru": "10 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
         "term": "petting zoo"
+    },
+    "past_terms_4": {
+        "date": "December 11th",
+        "date_fr": "11 d\u00e9cembre",
+        "date_es": "11 de diciembre",
+        "date_it": "11 dicembre",
+        "date_ru": "11 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "cap off"
     }
 }
