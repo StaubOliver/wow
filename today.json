@@ -1,18 +1,18 @@
 {
-    "word": "across-the-board",
-    "expression": "pull ______",
-    "today": "December 14th, 2026",
-    "date_fr": "14 d\u00e9cembre 2026",
-    "date_es": "14 de diciembre de 2026",
-    "date_it": "14 dicembre 2026",
-    "date_ru": "14 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+    "word": "misstep",
+    "expression": "monkey _______",
+    "today": "December 15th, 2026",
+    "date_fr": "15 d\u00e9cembre 2026",
+    "date_es": "15 de diciembre de 2026",
+    "date_it": "15 dicembre 2026",
+    "date_ru": "15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
-        "date": "December 2nd",
-        "date_fr": "2 d\u00e9cembre",
-        "date_es": "2 de diciembre",
-        "date_it": "2 dicembre",
-        "date_ru": "2 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "uneven"
+        "date": "December 4th",
+        "date_fr": "4 d\u00e9cembre",
+        "date_es": "4 de diciembre",
+        "date_it": "4 dicembre",
+        "date_ru": "4 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "willingly"
     },
     "past_terms_2": {
         "date": "December 6th",
@@ -23,19 +23,19 @@
         "term": "reinstate"
     },
     "past_terms_3": {
-        "date": "December 8th",
-        "date_fr": "8 d\u00e9cembre",
-        "date_es": "8 de diciembre",
-        "date_it": "8 dicembre",
-        "date_ru": "8 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "dwindle away"
+        "date": "December 13th",
+        "date_fr": "13 d\u00e9cembre",
+        "date_es": "13 de diciembre",
+        "date_it": "13 dicembre",
+        "date_ru": "13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "drift apart"
     },
     "past_terms_4": {
-        "date": "December 9th",
-        "date_fr": "9 d\u00e9cembre",
-        "date_es": "9 de diciembre",
-        "date_it": "9 dicembre",
-        "date_ru": "9 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "thorny issue"
+        "date": "December 14th",
+        "date_fr": "14 d\u00e9cembre",
+        "date_es": "14 de diciembre",
+        "date_it": "14 dicembre",
+        "date_ru": "14 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "pull strings"
     }
 }
