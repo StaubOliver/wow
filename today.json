@@ -1,11 +1,11 @@
 {
-    "word": "misstep",
-    "expression": "monkey _______",
-    "today": "December 15th, 2026",
-    "date_fr": "15 d\u00e9cembre 2026",
-    "date_es": "15 de diciembre de 2026",
-    "date_it": "15 dicembre 2026",
-    "date_ru": "15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+    "word": "unwind",
+    "expression": "tight-knit ________",
+    "today": "December 16th, 2026",
+    "date_fr": "16 d\u00e9cembre 2026",
+    "date_es": "16 de diciembre de 2026",
+    "date_it": "16 dicembre 2026",
+    "date_ru": "16 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
         "date": "December 4th",
         "date_fr": "4 d\u00e9cembre",
@@ -15,12 +15,12 @@
         "term": "willingly"
     },
     "past_terms_2": {
-        "date": "December 6th",
-        "date_fr": "6 d\u00e9cembre",
-        "date_es": "6 de diciembre",
-        "date_it": "6 dicembre",
-        "date_ru": "6 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "reinstate"
+        "date": "December 10th",
+        "date_fr": "10 d\u00e9cembre",
+        "date_es": "10 de diciembre",
+        "date_it": "10 dicembre",
+        "date_ru": "10 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "accrue"
     },
     "past_terms_3": {
         "date": "December 13th",
@@ -31,11 +31,11 @@
         "term": "drift apart"
     },
     "past_terms_4": {
-        "date": "December 14th",
-        "date_fr": "14 d\u00e9cembre",
-        "date_es": "14 de diciembre",
-        "date_it": "14 dicembre",
-        "date_ru": "14 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "pull strings"
+        "date": "December 15th",
+        "date_fr": "15 d\u00e9cembre",
+        "date_es": "15 de diciembre",
+        "date_it": "15 dicembre",
+        "date_ru": "15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "monkey business"
     }
 }
