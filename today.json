@@ -1,12 +1,20 @@
 {
-    "word": "preclude",
-    "expression": "herding ___",
-    "today": "December 17th, 2026",
-    "date_fr": "17 d\u00e9cembre 2026",
-    "date_es": "17 de diciembre de 2026",
-    "date_it": "17 dicembre 2026",
-    "date_ru": "17 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+    "word": "almighty",
+    "expression": "pep ___",
+    "today": "December 18th, 2026",
+    "date_fr": "18 d\u00e9cembre 2026",
+    "date_es": "18 de diciembre de 2026",
+    "date_it": "18 dicembre 2026",
+    "date_ru": "18 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
+        "date": "December 6th",
+        "date_fr": "6 d\u00e9cembre",
+        "date_es": "6 de diciembre",
+        "date_it": "6 dicembre",
+        "date_ru": "6 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "reinstate"
+    },
+    "past_terms_2": {
         "date": "December 7th",
         "date_fr": "7 d\u00e9cembre",
         "date_es": "7 de diciembre",
@@ -14,28 +22,20 @@
         "date_ru": "7 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
         "term": "writ"
     },
-    "past_terms_2": {
+    "past_terms_3": {
         "date": "December 8th",
         "date_fr": "8 d\u00e9cembre",
         "date_es": "8 de diciembre",
         "date_it": "8 dicembre",
         "date_ru": "8 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "wiggly"
-    },
-    "past_terms_3": {
-        "date": "December 9th",
-        "date_fr": "9 d\u00e9cembre",
-        "date_es": "9 de diciembre",
-        "date_it": "9 dicembre",
-        "date_ru": "9 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "thorny issue"
+        "term": "dwindle away"
     },
     "past_terms_4": {
-        "date": "December 12th",
-        "date_fr": "12 d\u00e9cembre",
-        "date_es": "12 de diciembre",
-        "date_it": "12 dicembre",
-        "date_ru": "12 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "gut reaction"
+        "date": "December 15th",
+        "date_fr": "15 d\u00e9cembre",
+        "date_es": "15 de diciembre",
+        "date_it": "15 dicembre",
+        "date_ru": "15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "monkey business"
     }
 }
