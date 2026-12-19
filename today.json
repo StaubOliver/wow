@@ -1,20 +1,12 @@
 {
-    "word": "almighty",
-    "expression": "pep ___",
-    "today": "December 18th, 2026",
-    "date_fr": "18 d\u00e9cembre 2026",
-    "date_es": "18 de diciembre de 2026",
-    "date_it": "18 dicembre 2026",
-    "date_ru": "18 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+    "word": "obnoxiously",
+    "expression": "work _______",
+    "today": "December 19th, 2026",
+    "date_fr": "19 d\u00e9cembre 2026",
+    "date_es": "19 de diciembre de 2026",
+    "date_it": "19 dicembre 2026",
+    "date_ru": "19 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
     "past_terms_1": {
-        "date": "December 6th",
-        "date_fr": "6 d\u00e9cembre",
-        "date_es": "6 de diciembre",
-        "date_it": "6 dicembre",
-        "date_ru": "6 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "reinstate"
-    },
-    "past_terms_2": {
         "date": "December 7th",
         "date_fr": "7 d\u00e9cembre",
         "date_es": "7 de diciembre",
@@ -22,20 +14,28 @@
         "date_ru": "7 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
         "term": "writ"
     },
-    "past_terms_3": {
+    "past_terms_2": {
         "date": "December 8th",
         "date_fr": "8 d\u00e9cembre",
         "date_es": "8 de diciembre",
         "date_it": "8 dicembre",
         "date_ru": "8 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "dwindle away"
+        "term": "wiggly"
+    },
+    "past_terms_3": {
+        "date": "December 9th",
+        "date_fr": "9 d\u00e9cembre",
+        "date_es": "9 de diciembre",
+        "date_it": "9 dicembre",
+        "date_ru": "9 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "thorny issue"
     },
     "past_terms_4": {
-        "date": "December 15th",
-        "date_fr": "15 d\u00e9cembre",
-        "date_es": "15 de diciembre",
-        "date_it": "15 dicembre",
-        "date_ru": "15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
-        "term": "monkey business"
+        "date": "December 16th",
+        "date_fr": "16 d\u00e9cembre",
+        "date_es": "16 de diciembre",
+        "date_it": "16 dicembre",
+        "date_ru": "16 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u0433.",
+        "term": "tight-knit community"
     }
 }
